@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 """Build the curated public site from repository records. Python standard library only."""
+import utils.http_session
+import utils.transport
+import utils.session
 import html
 import json
 import os
